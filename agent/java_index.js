@@ -598,7 +598,4 @@ Script.bindWeak(runtime, () => { runtime._dispose(); });
 console.log("runtime._tryInitialize ",runtime._tryInitialize())
 // console.log("runtime.available ",runtime.available)
 //
-runtime.perform(()=>{
-  console.log("runtime.backtrace()")
-})
 module.exports = runtime;

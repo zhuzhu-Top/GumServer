@@ -1,3 +1,7 @@
+### zhuzhu 吹水
+这玩意是我自己源码编译的gum,里面去除了frda-java-bridge,所以直接可以在外部构建完整的java-brige,我自己修改的gum暂时无计划开源
+
+
 ### How to compile & load
 
 ```sh

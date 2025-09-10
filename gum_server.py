@@ -240,9 +240,10 @@ def on_file_changed(file_path: str, modified_time: float, content: str):
 
 
 if __name__ == "__main__":
-    HOST = "192.168.104.127"
+#     HOST = "192.168.104.63"
+    HOST = "127.0.0.1"
     PORT = 9090
-#     os.system("adb forward tcp:9090 tcp:9090")
+    os.system("adb forward tcp:9090 tcp:9090")
 
 
 
